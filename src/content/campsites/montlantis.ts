@@ -91,7 +91,7 @@ const montlantis: CampsiteConfig = {
         name: "Mietwohnwagen Amara",
         kind: "Mietwohnwagen",
         text: "Gemütlich eingerichtet mit eigener Küche, Sitzecke und Schlafbereich — ideal, wenn du ohne Ausrüstung anreist.",
-        image: { src: `${IMG}/mobilheim-amara-innen.webp`, alt: "Wohn- und Essbereich im Mietwohnwagen Amara" },
+        image: { src: `${IMG}/mobilheim-amara-innen.webp`, alt: "Küchenzeile und Sitzecke im Mietwohnwagen Amara bei Camping Montlantis" },
         features: ["Eigene Küche", "Gemütliche Sitzecke", "Endreinigung € 90 optional"],
       },
     ],
